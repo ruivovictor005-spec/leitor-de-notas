@@ -3,17 +3,37 @@
 Lê tudo o que o cliente mandou (PDF, foto, print, `.zip`, com subpastas) e gera uma planilha só,
 com uma aba para cada tipo de documento. Funciona **offline e sem IA**.
 
-## Como usar — `LeitorDeNotas.exe` (sem instalar nada)
+## Como instalar (Windows 10/11)
 
-**Baixar:** [página de downloads](https://github.com/ruivovictor005-spec/leitor-de-notas/releases/latest)
+Funciona também com o **Controle Inteligente de Aplicativos** do Windows 11 ligado. Não precisa desligar nenhuma
+proteção nem ser administrador. A internet só é usada na instalação.
 
-- `LeitorDeNotas.exe`: só o programa (≈ 37 MB).
-- `LeitorDeNotas.zip`: o programa, este manual e uma pasta `exemplo` com notas fictícias para testar.
+**1. Instale o Python.** Na Microsoft Store, procure por **Python Install Manager** (da Python Software Foundation)
+e clique em Instalar. Ele também está em [python.org/downloads](https://www.python.org/downloads/).
 
-Depois de baixado, não precisa de internet nem de Python.
+**2. Abra o Terminal** (menu Iniciar, digite `Terminal` ou `PowerShell`) e rode estes três comandos, um de cada vez:
+
+```powershell
+py install 3.14
+```
+
+```powershell
+py -V:3.14 -m pip install https://github.com/ruivovictor005-spec/leitor-de-notas/archive/refs/tags/v1.1.0.zip
+```
+
+```powershell
+py -V:3.14 -m leitor_notas --criar-atalho
+```
+
+O primeiro instala a versão certa do Python, o segundo instala o programa e o terceiro cria o atalho
+**Leitor de Notas** na Área de Trabalho. Se o primeiro disser que o Python 3.14 já está instalado, siga adiante.
+
+Para desinstalar, apague o atalho e rode `py -V:3.14 -m pip uninstall leitor-de-notas`.
+
+## Como usar
 
 1. Extraia o `.zip` do cliente numa pasta.
-2. Dê **duplo clique** no `LeitorDeNotas.exe` e escolha a pasta, ou **arraste a pasta** para cima do `.exe`.
+2. Dê **duplo clique** no atalho **Leitor de Notas** e escolha a pasta, ou **arraste a pasta** para cima do atalho.
 3. No fim aparece a contagem (conferidos / para revisar) e a pergunta se quer abrir a planilha.
    Ela se chama `LEITURA - <nome da pasta>.xlsx` e fica **dentro da própria pasta**.
 
@@ -22,11 +42,16 @@ arquivo só funcionam quando a pasta está extraída.
 
 Observações:
 
-- A primeira abertura leva alguns segundos a mais (o `.exe` se descompacta numa pasta temporária).
 - Se a planilha estiver aberta no Excel, ele salva com a data e a hora no nome em vez de dar erro.
-- O `.exe` não tem assinatura digital: o Windows SmartScreen pode mostrar "O Windows protegeu o computador".
-  Se o antivírus ou uma regra da empresa bloquear, peça ao TI para liberar o arquivo.
-- Modo texto (script / agendador): `LeitorDeNotas.exe "C:\pasta" --terminal [--saida arquivo.xlsx] [--sem-ocr]`.
+- Modo texto (script / agendador): `py -V:3.14 -m leitor_notas "C:\pasta" --terminal [--saida arquivo.xlsx] [--sem-ocr]`.
+
+### E o `LeitorDeNotas.exe`?
+
+O `.exe` da [versão 1.0.0](https://github.com/ruivovictor005-spec/leitor-de-notas/releases/tag/v1.0.0) dispensa o
+Python, mas **não tem assinatura digital**. Com o Controle Inteligente de Aplicativos ligado, o Windows 11 o bloqueia e
+não oferece opção de liberar. Nesse caso, use a instalação acima em vez de desligar a proteção.
+
+Em computador de empresa, o antivírus ou uma regra interna pode bloquear qualquer uma das duas formas. Aí, peça ao TI.
 
 ## As abas da planilha
 

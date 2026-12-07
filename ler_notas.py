@@ -10,12 +10,14 @@ Uso:
     python ler_notas.py "C:\\caminho\\da\\pasta"            -> gera "LEITURA - <pasta>.xlsx" dentro da pasta
     python ler_notas.py "C:\\pasta" --saida resultado.xlsx
     python ler_notas.py "C:\\pasta" --sem-ocr               -> não tenta ler documentos escaneados
+    python -m leitor_notas --criar-atalho                  -> cria o atalho na Área de Trabalho
 """
 
 from __future__ import annotations
 
 import argparse
 import os
+import subprocess
 import sys
 import threading
 from datetime import datetime
@@ -144,13 +146,29 @@ def modo_janela(entrada: Path | None, usar_ocr: bool) -> int:
     return 0
 
 
+def criar_atalho() -> int:
+    from leitor_notas import atalho
+
+    try:
+        print(f"Atalho criado: {atalho.criar()}")
+    except (OSError, subprocess.SubprocessError) as e:
+        print(f"Não foi possível criar o atalho: {e}")
+        print("Para abrir sem ele: py -V:3.14 -m leitor_notas")
+        return 1
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("pasta", nargs="?", help="pasta (ou .zip) com os documentos")
     ap.add_argument("--saida", help='arquivo .xlsx de saída (padrão: "LEITURA - <pasta>.xlsx" dentro da pasta)')
     ap.add_argument("--sem-ocr", action="store_true", help="não ler documentos escaneados")
     ap.add_argument("--terminal", action="store_true", help="forçar o modo texto")
+    ap.add_argument("--criar-atalho", action="store_true", help="criar o atalho na Área de Trabalho e sair")
     args = ap.parse_args()
+
+    if args.criar_atalho:
+        return criar_atalho()
 
     # O .exe roda sem console (sys.stdout é None): nesse caso usa janelas.
     tem_console = sys.stdout is not None

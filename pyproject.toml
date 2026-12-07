@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leitor-de-notas"
+version = "1.1.0"
+description = "Lê notas fiscais, boletos e comprovantes em PDF e gera uma planilha Excel. Offline e sem IA."
+readme = "README.md"
+requires-python = ">=3.14"
+# Versões fixas de propósito: foram testadas com o Controle Inteligente de Aplicativos do Windows 11
+# ligado. Ao trocar uma delas, teste de novo num PC com essa proteção ativa.
+dependencies = [
+    "pdfplumber==0.11.11",
+    "openpyxl==3.1.5",
+    "pillow==13.0.0",
+    "pypdfium2==5.15.2",
+    "cryptography==51.0.1",
+    "cffi==2.1.1",
+    "charset-normalizer==3.5.3",
+]
+
+[project.urls]
+Homepage = "https://github.com/ruivovictor005-spec/leitor-de-notas"
+
+[tool.setuptools]
+py-modules = ["ler_notas"]
+packages = ["leitor_notas", "leitor_notas.layouts"]

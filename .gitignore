@@ -4,6 +4,7 @@ __pycache__/
 build/
 dist/
 *.spec
+*.egg-info/
 
 # Dados de clientes: nunca subir
 *.xlsx
