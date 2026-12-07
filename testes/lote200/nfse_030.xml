@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS35503082208261995000156000000000570226086668506766">
+<xLocEmi>São Paulo</xLocEmi><xLocPrestacao>São Paulo</xLocPrestacao><nNFSe>5702</nNFSe>
+<cLocIncid>3550308</cLocIncid><xLocIncid>São Paulo</xLocIncid><xTribNac>Vigilância, segurança ou monitoramento de bens.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-08-25T10:19:13-03:00</dhProc><nDFSe>969466</nDFSe>
+<emit><CNPJ>08261995000156</CNPJ><IM>505929</IM><xNome>CONSULTORIA ALFA SERVIÇOS EMPRESARIAIS LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>750</nro><xBairro>CENTRO</xBairro><cMun>3550308</cMun><UF>SP</UF><CEP>01310100</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>31054.55</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>1552.73</vISSQN><vTotalRet>1909.86</vTotalRet><vLiq>29144.69</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS355030820826199500015600001000000000007910">
+<tpAmb>2</tpAmb><dhEmi>2026-08-25T10:19:08-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>7910</nDPS>
+<dCompet>2026-08-25</dCompet><tpEmit>1</tpEmit><cLocEmi>3550308</cLocEmi>
+<prest><CNPJ>08261995000156</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>82254282000118</CNPJ><xNome>INDÚSTRIA DE ALIMENTOS SABOR BOM LTDA</xNome><end><endNac><cMun>4202404</cMun><CEP>89010000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>1607</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>3550308</cLocPrestacao></locPrest>
+<cServ><cTribNac>110201</cTribNac><xDescServ>Vigilância patrimonial desarmada 12x36</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>32689.00</vServ></vServPrest><vDescCondIncond><vDescIncond>1634.45</vDescIncond></vDescCondIncond>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>31054.55</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>201.85</vPis><vCofins>931.64</vCofins><tpRetPisCofins>3</tpRetPisCofins></piscofins><vRetIRRF>465.82</vRetIRRF><vRetCSLL>310.55</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS43149022213482877000108000000008851426094339534399">
+<xLocEmi>Porto Alegre</xLocEmi><xLocPrestacao>Porto Alegre</xLocPrestacao><nNFSe>88514</nNFSe>
+<cLocIncid>4314902</cLocIncid><xLocIncid>Porto Alegre</xLocIncid><xTribNac>Vigilância, segurança ou monitoramento de bens.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-09-07T10:54:33-03:00</dhProc><nDFSe>322866</nDFSe>
+<emit><CNPJ>13482877000108</CNPJ><IM>141613</IM><xNome>BETA TECNOLOGIA E SISTEMAS LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>503</nro><xBairro>CENTRO</xBairro><cMun>4314902</cMun><UF>RS</UF><CEP>90010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>37088.96</vBC><pAliqAplic>3.00</pAliqAplic><vISSQN>1112.67</vISSQN><vTotalRet>2280.97</vTotalRet><vLiq>34807.99</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS431490221348287700010800001000000000002146">
+<tpAmb>2</tpAmb><dhEmi>2026-09-07T10:54:28-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>2146</nDPS>
+<dCompet>2026-09-07</dCompet><tpEmit>1</tpEmit><cLocEmi>4314902</cLocEmi>
+<prest><CNPJ>13482877000108</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>32553669000105</CNPJ><xNome>HOSPITAL SÃO LUCAS S.A.</xNome><end><endNac><cMun>3550308</cMun><CEP>01310100</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>4180</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>4314902</cLocPrestacao></locPrest>
+<cServ><cTribNac>110201</cTribNac><xDescServ>Vigilância patrimonial desarmada 12x36</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>37088.96</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>3.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>37088.96</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>241.08</vPis><vCofins>1112.67</vCofins><tpRetPisCofins>3</tpRetPisCofins></piscofins><vRetIRRF>556.33</vRetIRRF><vRetCSLL>370.89</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

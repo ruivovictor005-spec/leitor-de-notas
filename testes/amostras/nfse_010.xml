@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS43149022100003703826509000000009739926054931349657">
+<xLocEmi>Porto Alegre</xLocEmi><xLocPrestacao>Porto Alegre</xLocPrestacao><nNFSe>97399</nNFSe>
+<cLocIncid>4314902</cLocIncid><xLocIncid>Porto Alegre</xLocIncid><xTribNac>Manutenção e reparação de edificações.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-05-11T17:33:53-03:00</dhProc><nDFSe>950853</nDFSe>
+<emit><CPF>03703826509</CPF><IM>507090</IM><xNome>JOÃO DA SILVA PEREIRA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>2759</nro><xBairro>CENTRO</xBairro><cMun>4314902</cMun><UF>RS</UF><CEP>90010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>23282.58</vBC><pAliqAplic>2.00</pAliqAplic><vISSQN>465.65</vISSQN><vTotalRet>465.65</vTotalRet><vLiq>22816.93</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS431490210000370382650900001000000000005202">
+<tpAmb>2</tpAmb><dhEmi>2026-05-11T17:33:48-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>5202</nDPS>
+<dCompet>2026-05-11</dCompet><tpEmit>1</tpEmit><cLocEmi>4314902</cLocEmi>
+<prest><CPF>03703826509</CPF><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>76452912000166</CNPJ><xNome>INDÚSTRIA DE ALIMENTOS SABOR BOM LTDA</xNome><end><endNac><cMun>3106200</cMun><CEP>30130000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>4496</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>4314902</cLocPrestacao></locPrest>
+<cServ><cTribNac>071701</cTribNac><xDescServ>Manutenção corretiva em sistema hidráulico do galpão 3</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>23282.58</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>2</tpRetISSQN><pAliq>2.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>23282.58</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>151.34</vPis><vCofins>698.48</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

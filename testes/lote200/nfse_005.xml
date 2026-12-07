@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS42024042260313721000183000000001947126015195135064">
+<xLocEmi>Blumenau</xLocEmi><xLocPrestacao>Blumenau</xLocPrestacao><nNFSe>19471</nNFSe>
+<cLocIncid>4202404</cLocIncid><xLocIncid>Blumenau</xLocIncid><xTribNac>Manutenção e reparação de edificações.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-01-03T10:39:29-03:00</dhProc><nDFSe>251118</nDFSe>
+<emit><CNPJ>60313721000183</CNPJ><IM>117151</IM><xNome>CONSULTORIA ALFA SERVIÇOS EMPRESARIAIS LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>1404</nro><xBairro>CENTRO</xBairro><cMun>4202404</cMun><UF>SC</UF><CEP>89010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>35932.23</vBC><pAliqAplic>3.00</pAliqAplic><vISSQN>1077.97</vISSQN><vTotalRet>1311.53</vTotalRet><vLiq>34620.70</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS420240426031372100018300001000000000004133">
+<tpAmb>2</tpAmb><dhEmi>2026-01-03T10:39:24-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>4133</nDPS>
+<dCompet>2026-01-03</dCompet><tpEmit>1</tpEmit><cLocEmi>4202404</cLocEmi>
+<prest><CNPJ>60313721000183</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>59010928000108</CNPJ><xNome>HOSPITAL SÃO LUCAS S.A.</xNome><end><endNac><cMun>4106902</cMun><CEP>80010000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>704</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>4202404</cLocPrestacao></locPrest>
+<cServ><cTribNac>071701</cTribNac><xDescServ>Manutenção corretiva em sistema hidráulico do galpão 3</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>39924.70</vServ></vServPrest><vDescCondIncond><vDescIncond>3992.47</vDescIncond></vDescCondIncond>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>3.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>35932.23</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>233.56</vPis><vCofins>1077.97</vCofins><tpRetPisCofins>4</tpRetPisCofins></piscofins></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS53001082218394475000175000000002259126031321067666">
+<xLocEmi>Brasília</xLocEmi><xLocPrestacao>Brasília</xLocPrestacao><nNFSe>22591</nNFSe>
+<cLocIncid>5300108</cLocIncid><xLocIncid>Brasília</xLocIncid><xTribNac>Manutenção e reparação de edificações.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-03-27T12:15:48-03:00</dhProc><nDFSe>836752</nDFSe>
+<emit><CNPJ>18394475000175</CNPJ><IM>273697</IM><xNome>GAMA LIMPEZA E CONSERVAÇÃO EIRELI</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>1537</nro><xBairro>CENTRO</xBairro><cMun>5300108</cMun><UF>DF</UF><CEP>70040000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>3778.84</vBC><pAliqAplic>3.00</pAliqAplic><vISSQN>113.37</vISSQN><vTotalRet>232.40</vTotalRet><vLiq>3546.44</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS530010821839447500017500001000000000002498">
+<tpAmb>2</tpAmb><dhEmi>2026-03-27T12:15:43-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>2498</nDPS>
+<dCompet>2026-03-27</dCompet><tpEmit>1</tpEmit><cLocEmi>5300108</cLocEmi>
+<prest><CNPJ>18394475000175</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>89793218000154</CNPJ><xNome>COMÉRCIO DE PEÇAS RODA VIVA LTDA</xNome><end><endNac><cMun>3304557</cMun><CEP>20040002</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>1261</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>5300108</cLocPrestacao></locPrest>
+<cServ><cTribNac>071701</cTribNac><xDescServ>Manutenção corretiva em sistema hidráulico do galpão 3</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>3778.84</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>3.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>3778.84</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>24.56</vPis><vCofins>113.37</vCofins><tpRetPisCofins>1</tpRetPisCofins></piscofins><vRetIRRF>56.68</vRetIRRF><vRetCSLL>37.79</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

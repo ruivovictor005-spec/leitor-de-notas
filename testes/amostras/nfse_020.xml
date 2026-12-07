@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS41069022252866753000188000000002256126113082891355">
+<xLocEmi>Curitiba</xLocEmi><xLocPrestacao>Curitiba</xLocPrestacao><nNFSe>22561</nNFSe>
+<cLocIncid>4106902</cLocIncid><xLocIncid>Curitiba</xLocIncid><xTribNac>Limpeza, manutenção e conservação de imóveis.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-11-20T18:10:12-03:00</dhProc><nDFSe>109984</nDFSe>
+<emit><CNPJ>52866753000188</CNPJ><IM>509724</IM><xNome>CONSULTORIA ALFA SERVIÇOS EMPRESARIAIS LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>2135</nro><xBairro>CENTRO</xBairro><cMun>4106902</cMun><UF>PR</UF><CEP>80010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>34242.36</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>1712.12</vISSQN><vTotalRet>3818.03</vTotalRet><vLiq>30424.33</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS410690225286675300018800001000000000003336">
+<tpAmb>2</tpAmb><dhEmi>2026-11-20T18:10:07-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>3336</nDPS>
+<dCompet>2026-11-20</dCompet><tpEmit>1</tpEmit><cLocEmi>4106902</cLocEmi>
+<prest><CNPJ>52866753000188</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>47897133000176</CNPJ><xNome>INDÚSTRIA DE ALIMENTOS SABOR BOM LTDA</xNome><end><endNac><cMun>3550308</cMun><CEP>01310100</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>3263</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>4106902</cLocPrestacao></locPrest>
+<cServ><cTribNac>071001</cTribNac><xDescServ>Serviços de limpeza e conservação predial - posto 44h</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>36044.59</vServ></vServPrest><vDescCondIncond><vDescIncond>1802.23</vDescIncond></vDescCondIncond>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>2</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>34242.36</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>222.58</vPis><vCofins>1027.27</vCofins><tpRetPisCofins>3</tpRetPisCofins></piscofins><vRetIRRF>513.64</vRetIRRF><vRetCSLL>342.42</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

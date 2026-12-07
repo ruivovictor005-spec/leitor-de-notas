@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS35503082294866283000100000000005900126096348625588">
+<xLocEmi>São Paulo</xLocEmi><xLocPrestacao>São Paulo</xLocPrestacao><nNFSe>59001</nNFSe>
+<cLocIncid>3550308</cLocIncid><xLocIncid>São Paulo</xLocIncid><xTribNac>Análise e desenvolvimento de sistemas.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-09-16T12:43:24-03:00</dhProc><nDFSe>554670</nDFSe>
+<emit><CNPJ>94866283000100</CNPJ><IM>663622</IM><xNome>ETA MARKETING DIGITAL E COMUNICAÇÃO LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>1378</nro><xBairro>CENTRO</xBairro><cMun>3550308</cMun><UF>SP</UF><CEP>01310100</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>39289.80</vBC><pAliqAplic>2.00</pAliqAplic><vISSQN>785.80</vISSQN><vTotalRet>589.35</vTotalRet><vLiq>38700.45</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS355030829486628300010000001000000000005342">
+<tpAmb>2</tpAmb><dhEmi>2026-09-16T12:43:19-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>5342</nDPS>
+<dCompet>2026-09-16</dCompet><tpEmit>1</tpEmit><cLocEmi>3550308</cLocEmi>
+<prest><CNPJ>94866283000100</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>60161055000105</CNPJ><xNome>INDÚSTRIA DE ALIMENTOS SABOR BOM LTDA</xNome><end><endNac><cMun>3550308</cMun><CEP>01310100</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>1696</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>3550308</cLocPrestacao></locPrest>
+<cServ><cTribNac>010101</cTribNac><xDescServ>Desenvolvimento de módulo de faturamento conforme contrato 12/2026</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>39289.80</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>2.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>39289.80</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>255.38</vPis><vCofins>1178.69</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins><vRetIRRF>589.35</vRetIRRF></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

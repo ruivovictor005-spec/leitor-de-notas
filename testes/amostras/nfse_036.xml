@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS41069022277204126000102000000004710926022968356998">
+<xLocEmi>Curitiba</xLocEmi><xLocPrestacao>Curitiba</xLocPrestacao><nNFSe>47109</nNFSe>
+<cLocIncid>4106902</cLocIncid><xLocIncid>Curitiba</xLocIncid><xTribNac>Análise e desenvolvimento de sistemas.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-02-07T14:24:09-03:00</dhProc><nDFSe>303868</nDFSe>
+<emit><CNPJ>77204126000102</CNPJ><IM>366707</IM><xNome>BETA TECNOLOGIA E SISTEMAS LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>1050</nro><xBairro>CENTRO</xBairro><cMun>4106902</cMun><UF>PR</UF><CEP>80010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>991.91</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>49.60</vISSQN><vTotalRet>49.60</vTotalRet><vLiq>942.31</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS410690227720412600010200001000000000006405">
+<tpAmb>2</tpAmb><dhEmi>2026-02-07T14:24:04-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>6405</nDPS>
+<dCompet>2026-02-07</dCompet><tpEmit>1</tpEmit><cLocEmi>4106902</cLocEmi>
+<prest><CNPJ>77204126000102</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>34789235000126</CNPJ><xNome>HOSPITAL SÃO LUCAS S.A.</xNome><end><endNac><cMun>5300108</cMun><CEP>70040000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>1793</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>4106902</cLocPrestacao></locPrest>
+<cServ><cTribNac>010101</cTribNac><xDescServ>Desenvolvimento de módulo de faturamento conforme contrato 12/2026</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>991.91</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>2</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>991.91</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>6.45</vPis><vCofins>29.76</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS41069022212924010000100000000004727026045186974130">
+<xLocEmi>Curitiba</xLocEmi><xLocPrestacao>Curitiba</xLocPrestacao><nNFSe>47270</nNFSe>
+<cLocIncid>4106902</cLocIncid><xLocIncid>Curitiba</xLocIncid><xTribNac>Assessoria ou consultoria de qualquer natureza.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-04-20T12:43:17-03:00</dhProc><nDFSe>273604</nDFSe>
+<emit><CNPJ>12924010000100</CNPJ><IM>198637</IM><xNome>BETA TECNOLOGIA E SISTEMAS LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>624</nro><xBairro>CENTRO</xBairro><cMun>4106902</cMun><UF>PR</UF><CEP>80010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>32941.03</vBC><pAliqAplic>3.00</pAliqAplic><vISSQN>988.23</vISSQN><vTotalRet>2025.88</vTotalRet><vLiq>30915.15</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS410690221292401000010000001000000000001981">
+<tpAmb>2</tpAmb><dhEmi>2026-04-20T12:43:12-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>1981</nDPS>
+<dCompet>2026-04-20</dCompet><tpEmit>1</tpEmit><cLocEmi>4106902</cLocEmi>
+<prest><CNPJ>12924010000100</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>21005217000164</CNPJ><xNome>INDÚSTRIA DE ALIMENTOS SABOR BOM LTDA</xNome><end><endNac><cMun>4106902</cMun><CEP>80010000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>1435</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>4106902</cLocPrestacao></locPrest>
+<cServ><cTribNac>170101</cTribNac><xDescServ>Consultoria tributária referente ao mês de competência</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>32941.03</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>3.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>32941.03</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>214.12</vPis><vCofins>988.23</vCofins><tpRetPisCofins>3</tpRetPisCofins></piscofins><vRetIRRF>494.12</vRetIRRF><vRetCSLL>329.41</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

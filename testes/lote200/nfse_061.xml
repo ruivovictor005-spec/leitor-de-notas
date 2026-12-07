@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS53001082210672432000100000000004207226024793600828">
+<xLocEmi>Brasília</xLocEmi><xLocPrestacao>Brasília</xLocPrestacao><nNFSe>42072</nNFSe>
+<cLocIncid>5300108</cLocIncid><xLocIncid>Brasília</xLocIncid><xTribNac>Manutenção e reparação de edificações.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-02-04T12:45:20-03:00</dhProc><nDFSe>656280</nDFSe>
+<emit><CNPJ>10672432000100</CNPJ><IM>853581</IM><xNome>GAMA LIMPEZA E CONSERVAÇÃO EIRELI</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>2201</nro><xBairro>CENTRO</xBairro><cMun>5300108</cMun><UF>DF</UF><CEP>70040000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>24606.28</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>1230.31</vISSQN><vTotalRet>898.13</vTotalRet><vLiq>23708.15</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS530010821067243200010000001000000000006249">
+<tpAmb>2</tpAmb><dhEmi>2026-02-04T12:45:15-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>6249</nDPS>
+<dCompet>2026-02-04</dCompet><tpEmit>1</tpEmit><cLocEmi>5300108</cLocEmi>
+<prest><CNPJ>10672432000100</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>95025990000129</CNPJ><xNome>TRANSPORTADORA CAMINHO CERTO LTDA</xNome><end><endNac><cMun>4106902</cMun><CEP>80010000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>211</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>5300108</cLocPrestacao></locPrest>
+<cServ><cTribNac>071701</cTribNac><xDescServ>Manutenção corretiva em sistema hidráulico do galpão 3</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>24606.28</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>24606.28</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>159.94</vPis><vCofins>738.19</vCofins><tpRetPisCofins>4</tpRetPisCofins></piscofins></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

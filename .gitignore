@@ -1,0 +1,15 @@
+# Ambiente e montagem
+.venv/
+__pycache__/
+build/
+dist/
+*.spec
+
+# Dados de clientes: nunca subir
+*.xlsx
+*.zip
+LEITURA - *
+
+# NF-e de empresas reais usadas só em teste local
+testes/nfe_reais/
+testes/nfe_wizard_reais/

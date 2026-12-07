@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS33045572217974197000162000000002896726027647364244">
+<xLocEmi>Rio de Janeiro</xLocEmi><xLocPrestacao>Rio de Janeiro</xLocPrestacao><nNFSe>28967</nNFSe>
+<cLocIncid>3304557</cLocIncid><xLocIncid>Rio de Janeiro</xLocIncid><xTribNac>Análise e desenvolvimento de sistemas.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-02-26T12:15:08-03:00</dhProc><nDFSe>559046</nDFSe>
+<emit><CNPJ>17974197000162</CNPJ><IM>469213</IM><xNome>ÉPSILON ASSESSORIA CONTÁBIL LTDA - ME</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>736</nro><xBairro>CENTRO</xBairro><cMun>3304557</cMun><UF>RJ</UF><CEP>20040002</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>14456.55</vBC><pAliqAplic>3.00</pAliqAplic><vISSQN>433.70</vISSQN><vTotalRet>889.09</vTotalRet><vLiq>13567.46</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS330455721797419700016200001000000000009552">
+<tpAmb>2</tpAmb><dhEmi>2026-02-26T12:15:03-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>9552</nDPS>
+<dCompet>2026-02-26</dCompet><tpEmit>1</tpEmit><cLocEmi>3304557</cLocEmi>
+<prest><CNPJ>17974197000162</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>22176202000121</CNPJ><xNome>INDÚSTRIA DE ALIMENTOS SABOR BOM LTDA</xNome><end><endNac><cMun>3550308</cMun><CEP>01310100</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>1326</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>3304557</cLocPrestacao></locPrest>
+<cServ><cTribNac>010101</cTribNac><xDescServ>Desenvolvimento de módulo de faturamento conforme contrato 12/2026</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>14456.55</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>3.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>14456.55</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>93.97</vPis><vCofins>433.70</vCofins><tpRetPisCofins>1</tpRetPisCofins></piscofins><vRetIRRF>216.85</vRetIRRF><vRetCSLL>144.57</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

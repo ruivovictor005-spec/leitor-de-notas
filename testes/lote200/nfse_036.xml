@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS41069022240085997000144000000001375226038733609849">
+<xLocEmi>Curitiba</xLocEmi><xLocPrestacao>Curitiba</xLocPrestacao><nNFSe>13752</nNFSe>
+<cLocIncid>4106902</cLocIncid><xLocIncid>Curitiba</xLocIncid><xTribNac>Vigilância, segurança ou monitoramento de bens.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-03-08T09:04:03-03:00</dhProc><nDFSe>633280</nDFSe>
+<emit><CNPJ>40085997000144</CNPJ><IM>334411</IM><xNome>ÉPSILON ASSESSORIA CONTÁBIL LTDA - ME</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>262</nro><xBairro>CENTRO</xBairro><cMun>4106902</cMun><UF>PR</UF><CEP>80010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>15862.35</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>793.12</vISSQN><vTotalRet>975.54</vTotalRet><vLiq>14886.81</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS410690224008599700014400001000000000000203">
+<tpAmb>2</tpAmb><dhEmi>2026-03-08T09:03:58-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>203</nDPS>
+<dCompet>2026-03-08</dCompet><tpEmit>1</tpEmit><cLocEmi>4106902</cLocEmi>
+<prest><CNPJ>40085997000144</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>98732000000180</CNPJ><xNome>INDÚSTRIA DE ALIMENTOS SABOR BOM LTDA</xNome><end><endNac><cMun>5300108</cMun><CEP>70040000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>1431</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>4106902</cLocPrestacao></locPrest>
+<cServ><cTribNac>110201</cTribNac><xDescServ>Vigilância patrimonial desarmada 12x36</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>16697.21</vServ></vServPrest><vDescCondIncond><vDescIncond>834.86</vDescIncond></vDescCondIncond>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>15862.35</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>103.11</vPis><vCofins>475.87</vCofins><tpRetPisCofins>1</tpRetPisCofins></piscofins><vRetIRRF>237.94</vRetIRRF><vRetCSLL>158.62</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

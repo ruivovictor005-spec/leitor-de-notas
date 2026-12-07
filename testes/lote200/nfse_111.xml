@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS43149022268313062000197000000002483226087909028345">
+<xLocEmi>Porto Alegre</xLocEmi><xLocPrestacao>Porto Alegre</xLocPrestacao><nNFSe>24832</nNFSe>
+<cLocIncid>4314902</cLocIncid><xLocIncid>Porto Alegre</xLocIncid><xTribNac>Limpeza, manutenção e conservação de imóveis.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-08-11T15:50:43-03:00</dhProc><nDFSe>809091</nDFSe>
+<emit><CNPJ>68313062000197</CNPJ><IM>115808</IM><xNome>ETA MARKETING DIGITAL E COMUNICAÇÃO LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>2264</nro><xBairro>CENTRO</xBairro><cMun>4314902</cMun><UF>RS</UF><CEP>90010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>14116.18</vBC><pAliqAplic>3.00</pAliqAplic><vISSQN>423.49</vISSQN><vTotalRet>1291.64</vTotalRet><vLiq>12824.54</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS431490226831306200019700001000000000002658">
+<tpAmb>2</tpAmb><dhEmi>2026-08-11T15:50:38-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>2658</nDPS>
+<dCompet>2026-08-11</dCompet><tpEmit>1</tpEmit><cLocEmi>4314902</cLocEmi>
+<prest><CNPJ>68313062000197</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+
+<serv><locPrest><cLocPrestacao>4314902</cLocPrestacao></locPrest>
+<cServ><cTribNac>071001</cTribNac><xDescServ>Serviços de limpeza e conservação predial - posto 44h</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>14859.14</vServ></vServPrest><vDescCondIncond><vDescIncond>742.96</vDescIncond></vDescCondIncond>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>2</tpRetISSQN><pAliq>3.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>14116.18</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>91.76</vPis><vCofins>423.49</vCofins><tpRetPisCofins>3</tpRetPisCofins></piscofins><vRetIRRF>211.74</vRetIRRF><vRetCSLL>141.16</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

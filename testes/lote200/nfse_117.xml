@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS43149022294199849000180000000001818826060425259078">
+<xLocEmi>Porto Alegre</xLocEmi><xLocPrestacao>Porto Alegre</xLocPrestacao><nNFSe>18188</nNFSe>
+<cLocIncid>4314902</cLocIncid><xLocIncid>Porto Alegre</xLocIncid><xTribNac>Análise e desenvolvimento de sistemas.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-06-07T07:29:45-03:00</dhProc><nDFSe>967582</nDFSe>
+<emit><CNPJ>94199849000180</CNPJ><IM>500296</IM><xNome>CONSULTORIA ALFA SERVIÇOS EMPRESARIAIS LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>453</nro><xBairro>CENTRO</xBairro><cMun>4314902</cMun><UF>RS</UF><CEP>90010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>37538.14</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>1876.91</vISSQN><vTotalRet>0.00</vTotalRet><vLiq>37538.14</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS431490229419984900018000001000000000007322">
+<tpAmb>2</tpAmb><dhEmi>2026-06-07T07:29:40-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>7322</nDPS>
+<dCompet>2026-06-07</dCompet><tpEmit>1</tpEmit><cLocEmi>4314902</cLocEmi>
+<prest><CNPJ>94199849000180</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+
+<serv><locPrest><cLocPrestacao>4314902</cLocPrestacao></locPrest>
+<cServ><cTribNac>010101</cTribNac><xDescServ>Desenvolvimento de módulo de faturamento conforme contrato 12/2026</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>37538.14</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>37538.14</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>244.00</vPis><vCofins>1126.14</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS42024042224098256000141000000001055226086926495192">
+<xLocEmi>Blumenau</xLocEmi><xLocPrestacao>Blumenau</xLocPrestacao><nNFSe>10552</nNFSe>
+<cLocIncid>4202404</cLocIncid><xLocIncid>Blumenau</xLocIncid><xTribNac>Assessoria ou consultoria de qualquer natureza.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-08-20T14:56:50-03:00</dhProc><nDFSe>372920</nDFSe>
+<emit><CNPJ>24098256000141</CNPJ><IM>362680</IM><xNome>CONSULTORIA ALFA SERVIÇOS EMPRESARIAIS LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>673</nro><xBairro>CENTRO</xBairro><cMun>4202404</cMun><UF>SC</UF><CEP>89010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>15694.42</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>784.72</vISSQN><vTotalRet>784.72</vTotalRet><vLiq>14909.70</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS420240422409825600014100001000000000004768">
+<tpAmb>2</tpAmb><dhEmi>2026-08-20T14:56:45-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>4768</nDPS>
+<dCompet>2026-08-20</dCompet><tpEmit>1</tpEmit><cLocEmi>4202404</cLocEmi>
+<prest><CNPJ>24098256000141</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>34807701000159</CNPJ><xNome>INDÚSTRIA DE ALIMENTOS SABOR BOM LTDA</xNome><end><endNac><cMun>4202404</cMun><CEP>89010000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>4098</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>4202404</cLocPrestacao></locPrest>
+<cServ><cTribNac>170101</cTribNac><xDescServ>Consultoria tributária referente ao mês de competência</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>15694.42</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>2</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>15694.42</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>102.01</vPis><vCofins>470.83</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS31062002100051678008389000000000408526115647776241">
+<xLocEmi>Belo Horizonte</xLocEmi><xLocPrestacao>Belo Horizonte</xLocPrestacao><nNFSe>4085</nNFSe>
+<cLocIncid>3106200</cLocIncid><xLocIncid>Belo Horizonte</xLocIncid><xTribNac>Manutenção e reparação de edificações.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-11-23T17:14:10-03:00</dhProc><nDFSe>364444</nDFSe>
+<emit><CPF>51678008389</CPF><IM>858527</IM><xNome>MARIA APARECIDA SOUZA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>305</nro><xBairro>CENTRO</xBairro><cMun>3106200</cMun><UF>MG</UF><CEP>30130000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>38481.62</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>1924.08</vISSQN><vTotalRet>577.22</vTotalRet><vLiq>37904.40</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS310620010005167800838900001000000000000686">
+<tpAmb>2</tpAmb><dhEmi>2026-11-23T17:14:05-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>686</nDPS>
+<dCompet>2026-11-23</dCompet><tpEmit>1</tpEmit><cLocEmi>3106200</cLocEmi>
+<prest><CPF>51678008389</CPF><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>20868288000128</CNPJ><xNome>INDÚSTRIA DE ALIMENTOS SABOR BOM LTDA</xNome><end><endNac><cMun>3106200</cMun><CEP>30130000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>3882</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>3106200</cLocPrestacao></locPrest>
+<cServ><cTribNac>071701</cTribNac><xDescServ>Manutenção corretiva em sistema hidráulico do galpão 3</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>38481.62</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>38481.62</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>250.13</vPis><vCofins>1154.45</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins><vRetIRRF>577.22</vRetIRRF></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

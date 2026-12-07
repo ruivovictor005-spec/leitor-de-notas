@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS53001082209323131000184000000008674726051730066055">
+<xLocEmi>Brasília</xLocEmi><xLocPrestacao>Brasília</xLocPrestacao><nNFSe>86747</nNFSe>
+<cLocIncid>5300108</cLocIncid><xLocIncid>Brasília</xLocIncid><xTribNac>Análise e desenvolvimento de sistemas.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-05-17T09:27:28-03:00</dhProc><nDFSe>678042</nDFSe>
+<emit><CNPJ>09323131000184</CNPJ><IM>149877</IM><xNome>ÉPSILON ASSESSORIA CONTÁBIL LTDA - ME</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>1471</nro><xBairro>CENTRO</xBairro><cMun>5300108</cMun><UF>DF</UF><CEP>70040000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>36015.05</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>1800.75</vISSQN><vTotalRet>2214.93</vTotalRet><vLiq>33800.12</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS530010820932313100018400001000000000000362">
+<tpAmb>2</tpAmb><dhEmi>2026-05-17T09:27:23-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>362</nDPS>
+<dCompet>2026-05-17</dCompet><tpEmit>1</tpEmit><cLocEmi>5300108</cLocEmi>
+<prest><CNPJ>09323131000184</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>49856601000190</CNPJ><xNome>TRANSPORTADORA CAMINHO CERTO LTDA</xNome><end><endNac><cMun>3550308</cMun><CEP>01310100</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>2994</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>5300108</cLocPrestacao></locPrest>
+<cServ><cTribNac>010101</cTribNac><xDescServ>Desenvolvimento de módulo de faturamento conforme contrato 12/2026</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>36015.05</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>36015.05</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>234.10</vPis><vCofins>1080.45</vCofins><tpRetPisCofins>1</tpRetPisCofins></piscofins><vRetIRRF>540.23</vRetIRRF><vRetCSLL>360.15</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

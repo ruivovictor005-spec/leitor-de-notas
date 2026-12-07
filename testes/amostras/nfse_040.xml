@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS35503082233437010000148000000007290326072810970755">
+<xLocEmi>São Paulo</xLocEmi><xLocPrestacao>São Paulo</xLocPrestacao><nNFSe>72903</nNFSe>
+<cLocIncid>3550308</cLocIncid><xLocIncid>São Paulo</xLocIncid><xTribNac>Limpeza, manutenção e conservação de imóveis.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-07-10T13:52:32-03:00</dhProc><nDFSe>867076</nDFSe>
+<emit><CNPJ>33437010000148</CNPJ><IM>940325</IM><xNome>GAMA LIMPEZA E CONSERVAÇÃO EIRELI</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>1355</nro><xBairro>CENTRO</xBairro><cMun>3550308</cMun><UF>SP</UF><CEP>01310100</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>31021.15</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>1551.06</vISSQN><vTotalRet>1132.27</vTotalRet><vLiq>29888.88</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS355030823343701000014800001000000000007087">
+<tpAmb>2</tpAmb><dhEmi>2026-07-10T13:52:27-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>7087</nDPS>
+<dCompet>2026-07-10</dCompet><tpEmit>1</tpEmit><cLocEmi>3550308</cLocEmi>
+<prest><CNPJ>33437010000148</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>87526239000188</CNPJ><xNome>COMÉRCIO DE PEÇAS RODA VIVA LTDA</xNome><end><endNac><cMun>4106902</cMun><CEP>80010000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>1957</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>3550308</cLocPrestacao></locPrest>
+<cServ><cTribNac>071001</cTribNac><xDescServ>Serviços de limpeza e conservação predial - posto 44h</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>31021.15</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>31021.15</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>201.64</vPis><vCofins>930.63</vCofins><tpRetPisCofins>4</tpRetPisCofins></piscofins></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

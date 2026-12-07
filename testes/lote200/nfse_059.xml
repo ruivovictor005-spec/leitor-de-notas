@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS35503082249452471000120000000003427926028937002234">
+<xLocEmi>São Paulo</xLocEmi><xLocPrestacao>São Paulo</xLocPrestacao><nNFSe>34279</nNFSe>
+<cLocIncid>3550308</cLocIncid><xLocIncid>São Paulo</xLocIncid><xTribNac>Limpeza, manutenção e conservação de imóveis.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-02-09T10:23:32-03:00</dhProc><nDFSe>251363</nDFSe>
+<emit><CNPJ>49452471000120</CNPJ><IM>680888</IM><xNome>ÉPSILON ASSESSORIA CONTÁBIL LTDA - ME</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>66</nro><xBairro>CENTRO</xBairro><cMun>3550308</cMun><UF>SP</UF><CEP>01310100</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>24429.03</vBC><pAliqAplic>2.00</pAliqAplic><vISSQN>488.58</vISSQN><vTotalRet>0.00</vTotalRet><vLiq>24429.03</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS355030824945247100012000001000000000003911">
+<tpAmb>2</tpAmb><dhEmi>2026-02-09T10:23:27-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>3911</nDPS>
+<dCompet>2026-02-09</dCompet><tpEmit>1</tpEmit><cLocEmi>3550308</cLocEmi>
+<prest><CNPJ>49452471000120</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+
+<serv><locPrest><cLocPrestacao>3550308</cLocPrestacao></locPrest>
+<cServ><cTribNac>071001</cTribNac><xDescServ>Serviços de limpeza e conservação predial - posto 44h</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>24429.03</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>2.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>24429.03</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>158.79</vPis><vCofins>732.87</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

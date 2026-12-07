@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS41069022100054446877712000000004864226112665326062">
+<xLocEmi>Curitiba</xLocEmi><xLocPrestacao>Curitiba</xLocPrestacao><nNFSe>48642</nNFSe>
+<cLocIncid>4106902</cLocIncid><xLocIncid>Curitiba</xLocIncid><xTribNac>Manutenção e reparação de edificações.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-11-11T07:59:37-03:00</dhProc><nDFSe>242335</nDFSe>
+<emit><CPF>54446877712</CPF><IM>229246</IM><xNome>MARIA APARECIDA SOUZA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>2020</nro><xBairro>CENTRO</xBairro><cMun>4106902</cMun><UF>PR</UF><CEP>80010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>26801.09</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>1340.05</vISSQN><vTotalRet>0.00</vTotalRet><vLiq>26801.09</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS410690210005444687771200001000000000008305">
+<tpAmb>2</tpAmb><dhEmi>2026-11-11T07:59:32-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>8305</nDPS>
+<dCompet>2026-11-11</dCompet><tpEmit>1</tpEmit><cLocEmi>4106902</cLocEmi>
+<prest><CPF>54446877712</CPF><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>23195963000193</CNPJ><xNome>HOSPITAL SÃO LUCAS S.A.</xNome><end><endNac><cMun>3106200</cMun><CEP>30130000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>1717</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>4106902</cLocPrestacao></locPrest>
+<cServ><cTribNac>071701</cTribNac><xDescServ>Manutenção corretiva em sistema hidráulico do galpão 3</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>26801.09</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>26801.09</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>174.21</vPis><vCofins>804.03</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

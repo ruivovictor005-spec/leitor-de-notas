@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS31062002299321571000195000000005976126098088413993">
+<xLocEmi>Belo Horizonte</xLocEmi><xLocPrestacao>Belo Horizonte</xLocPrestacao><nNFSe>59761</nNFSe>
+<cLocIncid>3106200</cLocIncid><xLocIncid>Belo Horizonte</xLocIncid><xTribNac>Manutenção e reparação de edificações.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-09-08T12:43:57-03:00</dhProc><nDFSe>276518</nDFSe>
+<emit><CNPJ>99321571000195</CNPJ><IM>350789</IM><xNome>DELTA ENGENHARIA E MANUTENÇÃO PREDIAL S.A.</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>1772</nro><xBairro>CENTRO</xBairro><cMun>3106200</cMun><UF>MG</UF><CEP>30130000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>7520.80</vBC><pAliqAplic>3.00</pAliqAplic><vISSQN>225.62</vISSQN><vTotalRet>688.15</vTotalRet><vLiq>6832.65</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS310620029932157100019500001000000000009590">
+<tpAmb>2</tpAmb><dhEmi>2026-09-08T12:43:52-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>9590</nDPS>
+<dCompet>2026-09-08</dCompet><tpEmit>1</tpEmit><cLocEmi>3106200</cLocEmi>
+<prest><CNPJ>99321571000195</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+
+<serv><locPrest><cLocPrestacao>3106200</cLocPrestacao></locPrest>
+<cServ><cTribNac>071701</cTribNac><xDescServ>Manutenção corretiva em sistema hidráulico do galpão 3</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>7520.80</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>2</tpRetISSQN><pAliq>3.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>7520.80</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>48.89</vPis><vCofins>225.62</vCofins><tpRetPisCofins>3</tpRetPisCofins></piscofins><vRetIRRF>112.81</vRetIRRF><vRetCSLL>75.21</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

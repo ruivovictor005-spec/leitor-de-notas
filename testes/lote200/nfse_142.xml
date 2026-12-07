@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS35503082211528962000134000000006196726057881186432">
+<xLocEmi>São Paulo</xLocEmi><xLocPrestacao>São Paulo</xLocPrestacao><nNFSe>61967</nNFSe>
+<cLocIncid>3550308</cLocIncid><xLocIncid>São Paulo</xLocIncid><xTribNac>Análise e desenvolvimento de sistemas.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-05-24T18:57:29-03:00</dhProc><nDFSe>614898</nDFSe>
+<emit><CNPJ>11528962000134</CNPJ><IM>122197</IM><xNome>DELTA ENGENHARIA E MANUTENÇÃO PREDIAL S.A.</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>2102</nro><xBairro>CENTRO</xBairro><cMun>3550308</cMun><UF>SP</UF><CEP>01310100</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>24368.44</vBC><pAliqAplic>3.00</pAliqAplic><vISSQN>731.05</vISSQN><vTotalRet>1498.65</vTotalRet><vLiq>22869.79</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS355030821152896200013400001000000000003711">
+<tpAmb>2</tpAmb><dhEmi>2026-05-24T18:57:24-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>3711</nDPS>
+<dCompet>2026-05-24</dCompet><tpEmit>1</tpEmit><cLocEmi>3550308</cLocEmi>
+<prest><CNPJ>11528962000134</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>32665513000108</CNPJ><xNome>INDÚSTRIA DE ALIMENTOS SABOR BOM LTDA</xNome><end><endNac><cMun>3106200</cMun><CEP>30130000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>1587</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>3550308</cLocPrestacao></locPrest>
+<cServ><cTribNac>010101</cTribNac><xDescServ>Desenvolvimento de módulo de faturamento conforme contrato 12/2026</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>24368.44</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>3.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>24368.44</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>158.39</vPis><vCofins>731.05</vCofins><tpRetPisCofins>3</tpRetPisCofins></piscofins><vRetIRRF>365.53</vRetIRRF><vRetCSLL>243.68</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

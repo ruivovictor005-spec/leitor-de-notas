@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS31062002288511311000166000000008950726019839812081">
+<xLocEmi>Belo Horizonte</xLocEmi><xLocPrestacao>Belo Horizonte</xLocPrestacao><nNFSe>89507</nNFSe>
+<cLocIncid>3106200</cLocIncid><xLocIncid>Belo Horizonte</xLocIncid><xTribNac>Assessoria ou consultoria de qualquer natureza.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-01-03T08:02:12-03:00</dhProc><nDFSe>977855</nDFSe>
+<emit><CNPJ>88511311000166</CNPJ><IM>71765</IM><xNome>ÉPSILON ASSESSORIA CONTÁBIL LTDA - ME</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>2936</nro><xBairro>CENTRO</xBairro><cMun>3106200</cMun><UF>MG</UF><CEP>30130000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>34324.60</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>1716.23</vISSQN><vTotalRet>2110.97</vTotalRet><vLiq>32213.63</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS310620028851131100016600001000000000009811">
+<tpAmb>2</tpAmb><dhEmi>2026-01-03T08:02:07-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>9811</nDPS>
+<dCompet>2026-01-03</dCompet><tpEmit>1</tpEmit><cLocEmi>3106200</cLocEmi>
+<prest><CNPJ>88511311000166</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>54444279000121</CNPJ><xNome>HOSPITAL SÃO LUCAS S.A.</xNome><end><endNac><cMun>4202404</cMun><CEP>89010000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>177</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>3106200</cLocPrestacao></locPrest>
+<cServ><cTribNac>170101</cTribNac><xDescServ>Consultoria tributária referente ao mês de competência</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>34324.60</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>34324.60</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>223.11</vPis><vCofins>1029.74</vCofins><tpRetPisCofins>3</tpRetPisCofins></piscofins><vRetIRRF>514.87</vRetIRRF><vRetCSLL>343.25</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS42024042246524473000199000000008162326051632842054">
+<xLocEmi>Blumenau</xLocEmi><xLocPrestacao>Blumenau</xLocPrestacao><nNFSe>81623</nNFSe>
+<cLocIncid>4202404</cLocIncid><xLocIncid>Blumenau</xLocIncid><xTribNac>Vigilância, segurança ou monitoramento de bens.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-05-04T11:00:03-03:00</dhProc><nDFSe>593060</nDFSe>
+<emit><CNPJ>46524473000199</CNPJ><IM>703486</IM><xNome>GAMA LIMPEZA E CONSERVAÇÃO EIRELI</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>2289</nro><xBairro>CENTRO</xBairro><cMun>4202404</cMun><UF>SC</UF><CEP>89010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>13558.96</vBC><pAliqAplic>3.00</pAliqAplic><vISSQN>406.77</vISSQN><vTotalRet>0.00</vTotalRet><vLiq>13558.96</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS420240424652447300019900001000000000007377">
+<tpAmb>2</tpAmb><dhEmi>2026-05-04T10:59:58-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>7377</nDPS>
+<dCompet>2026-05-04</dCompet><tpEmit>1</tpEmit><cLocEmi>4202404</cLocEmi>
+<prest><CNPJ>46524473000199</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>95761456000180</CNPJ><xNome>TRANSPORTADORA CAMINHO CERTO LTDA</xNome><end><endNac><cMun>3106200</cMun><CEP>30130000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>4389</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>4202404</cLocPrestacao></locPrest>
+<cServ><cTribNac>110201</cTribNac><xDescServ>Vigilância patrimonial desarmada 12x36</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>13558.96</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>3.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>13558.96</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>88.13</vPis><vCofins>406.77</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

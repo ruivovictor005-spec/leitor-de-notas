@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS35503082100023779971984000000005015026019455632817">
+<xLocEmi>São Paulo</xLocEmi><xLocPrestacao>São Paulo</xLocPrestacao><nNFSe>50150</nNFSe>
+<cLocIncid>3550308</cLocIncid><xLocIncid>São Paulo</xLocIncid><xTribNac>Assessoria ou consultoria de qualquer natureza.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-01-08T10:57:27-03:00</dhProc><nDFSe>248662</nDFSe>
+<emit><CPF>23779971984</CPF><IM>134142</IM><xNome>CARLOS EDUARDO LIMA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>2040</nro><xBairro>CENTRO</xBairro><cMun>3550308</cMun><UF>SP</UF><CEP>01310100</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>37650.12</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>1882.51</vISSQN><vTotalRet>564.75</vTotalRet><vLiq>37085.37</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS355030810002377997198400001000000000001705">
+<tpAmb>2</tpAmb><dhEmi>2026-01-08T10:57:22-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>1705</nDPS>
+<dCompet>2026-01-08</dCompet><tpEmit>1</tpEmit><cLocEmi>3550308</cLocEmi>
+<prest><CPF>23779971984</CPF><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>39815598000102</CNPJ><xNome>TRANSPORTADORA CAMINHO CERTO LTDA</xNome><end><endNac><cMun>4314902</cMun><CEP>90010000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>4964</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>3550308</cLocPrestacao></locPrest>
+<cServ><cTribNac>170101</cTribNac><xDescServ>Consultoria tributária referente ao mês de competência</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>39631.71</vServ></vServPrest><vDescCondIncond><vDescIncond>1981.59</vDescIncond></vDescCondIncond>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>37650.12</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>244.73</vPis><vCofins>1129.50</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins><vRetIRRF>564.75</vRetIRRF></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

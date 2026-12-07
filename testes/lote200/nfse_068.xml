@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS33045572260004974000175000000000136126019447157483">
+<xLocEmi>Rio de Janeiro</xLocEmi><xLocPrestacao>Rio de Janeiro</xLocPrestacao><nNFSe>1361</nNFSe>
+<cLocIncid>3304557</cLocIncid><xLocIncid>Rio de Janeiro</xLocIncid><xTribNac>Limpeza, manutenção e conservação de imóveis.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-01-20T17:22:33-03:00</dhProc><nDFSe>541686</nDFSe>
+<emit><CNPJ>60004974000175</CNPJ><IM>520355</IM><xNome>DELTA ENGENHARIA E MANUTENÇÃO PREDIAL S.A.</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>1646</nro><xBairro>CENTRO</xBairro><cMun>3304557</cMun><UF>RJ</UF><CEP>20040002</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>31558.25</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>1577.91</vISSQN><vTotalRet>473.37</vTotalRet><vLiq>31084.88</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS330455726000497400017500001000000000001119">
+<tpAmb>2</tpAmb><dhEmi>2026-01-20T17:22:28-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>1119</nDPS>
+<dCompet>2026-01-20</dCompet><tpEmit>1</tpEmit><cLocEmi>3304557</cLocEmi>
+<prest><CNPJ>60004974000175</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+
+<serv><locPrest><cLocPrestacao>3304557</cLocPrestacao></locPrest>
+<cServ><cTribNac>071001</cTribNac><xDescServ>Serviços de limpeza e conservação predial - posto 44h</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>31558.25</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>31558.25</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>205.13</vPis><vCofins>946.75</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins><vRetIRRF>473.37</vRetIRRF></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

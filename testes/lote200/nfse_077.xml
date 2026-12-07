@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS42024042284282384000172000000006327926031432361482">
+<xLocEmi>Blumenau</xLocEmi><xLocPrestacao>Blumenau</xLocPrestacao><nNFSe>63279</nNFSe>
+<cLocIncid>4202404</cLocIncid><xLocIncid>Blumenau</xLocIncid><xTribNac>Assessoria ou consultoria de qualquer natureza.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-03-22T18:31:47-03:00</dhProc><nDFSe>716094</nDFSe>
+<emit><CNPJ>84282384000172</CNPJ><IM>600629</IM><xNome>ZETA SEGURANÇA PATRIMONIAL LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>987</nro><xBairro>CENTRO</xBairro><cMun>4202404</cMun><UF>SC</UF><CEP>89010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>33733.71</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>1686.69</vISSQN><vTotalRet>3761.32</vTotalRet><vLiq>29972.39</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS420240428428238400017200001000000000003898">
+<tpAmb>2</tpAmb><dhEmi>2026-03-22T18:31:42-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>3898</nDPS>
+<dCompet>2026-03-22</dCompet><tpEmit>1</tpEmit><cLocEmi>4202404</cLocEmi>
+<prest><CNPJ>84282384000172</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+
+<serv><locPrest><cLocPrestacao>4202404</cLocPrestacao></locPrest>
+<cServ><cTribNac>170101</cTribNac><xDescServ>Consultoria tributária referente ao mês de competência</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>37481.90</vServ></vServPrest><vDescCondIncond><vDescIncond>3748.19</vDescIncond></vDescCondIncond>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>2</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>33733.71</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>219.27</vPis><vCofins>1012.01</vCofins><tpRetPisCofins>3</tpRetPisCofins></piscofins><vRetIRRF>506.01</vRetIRRF><vRetCSLL>337.34</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

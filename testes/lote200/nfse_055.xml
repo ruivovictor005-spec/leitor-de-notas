@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS31062002285789333000102000000004871626011010227510">
+<xLocEmi>Belo Horizonte</xLocEmi><xLocPrestacao>Belo Horizonte</xLocPrestacao><nNFSe>48716</nNFSe>
+<cLocIncid>3106200</cLocIncid><xLocIncid>Belo Horizonte</xLocIncid><xTribNac>Assessoria ou consultoria de qualquer natureza.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-01-16T12:55:11-03:00</dhProc><nDFSe>692942</nDFSe>
+<emit><CNPJ>85789333000102</CNPJ><IM>519938</IM><xNome>DELTA ENGENHARIA E MANUTENÇÃO PREDIAL S.A.</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>2404</nro><xBairro>CENTRO</xBairro><cMun>3106200</cMun><UF>MG</UF><CEP>30130000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>2696.67</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>134.83</vISSQN><vTotalRet>0.00</vTotalRet><vLiq>2696.67</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS310620028578933300010200001000000000007593">
+<tpAmb>2</tpAmb><dhEmi>2026-01-16T12:55:06-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>7593</nDPS>
+<dCompet>2026-01-16</dCompet><tpEmit>1</tpEmit><cLocEmi>3106200</cLocEmi>
+<prest><CNPJ>85789333000102</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>31245995000184</CNPJ><xNome>COMÉRCIO DE PEÇAS RODA VIVA LTDA</xNome><end><endNac><cMun>3304557</cMun><CEP>20040002</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>1677</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>3106200</cLocPrestacao></locPrest>
+<cServ><cTribNac>170101</cTribNac><xDescServ>Consultoria tributária referente ao mês de competência</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>2696.67</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>2696.67</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>17.53</vPis><vCofins>80.90</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS53001082100051388147530000000004367126083006464564">
+<xLocEmi>Brasília</xLocEmi><xLocPrestacao>Brasília</xLocPrestacao><nNFSe>43671</nNFSe>
+<cLocIncid>5300108</cLocIncid><xLocIncid>Brasília</xLocIncid><xTribNac>Assessoria ou consultoria de qualquer natureza.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-08-05T18:11:32-03:00</dhProc><nDFSe>712273</nDFSe>
+<emit><CPF>51388147530</CPF><IM>576982</IM><xNome>JOÃO DA SILVA PEREIRA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>363</nro><xBairro>CENTRO</xBairro><cMun>5300108</cMun><UF>DF</UF><CEP>70040000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>41803.66</vBC><pAliqAplic>2.00</pAliqAplic><vISSQN>836.07</vISSQN><vTotalRet>836.07</vTotalRet><vLiq>40967.59</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS530010810005138814753000001000000000006577">
+<tpAmb>2</tpAmb><dhEmi>2026-08-05T18:11:27-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>6577</nDPS>
+<dCompet>2026-08-05</dCompet><tpEmit>1</tpEmit><cLocEmi>5300108</cLocEmi>
+<prest><CPF>51388147530</CPF><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>23605624000138</CNPJ><xNome>INDÚSTRIA DE ALIMENTOS SABOR BOM LTDA</xNome><end><endNac><cMun>3106200</cMun><CEP>30130000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>4897</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>5300108</cLocPrestacao></locPrest>
+<cServ><cTribNac>170101</cTribNac><xDescServ>Consultoria tributária referente ao mês de competência</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>41803.66</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>2</tpRetISSQN><pAliq>2.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>41803.66</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>271.72</vPis><vCofins>1254.11</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS43149022242044103000101000000005378926098170724156">
+<xLocEmi>Porto Alegre</xLocEmi><xLocPrestacao>Porto Alegre</xLocPrestacao><nNFSe>53789</nNFSe>
+<cLocIncid>4314902</cLocIncid><xLocIncid>Porto Alegre</xLocIncid><xTribNac>Vigilância, segurança ou monitoramento de bens.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-09-10T15:21:49-03:00</dhProc><nDFSe>942797</nDFSe>
+<emit><CNPJ>42044103000101</CNPJ><IM>160000</IM><xNome>ZETA SEGURANÇA PATRIMONIAL LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>2601</nro><xBairro>CENTRO</xBairro><cMun>4314902</cMun><UF>RS</UF><CEP>90010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>35310.77</vBC><pAliqAplic>2.00</pAliqAplic><vISSQN>706.22</vISSQN><vTotalRet>2171.61</vTotalRet><vLiq>33139.16</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS431490224204410300010100001000000000004401">
+<tpAmb>2</tpAmb><dhEmi>2026-09-10T15:21:44-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>4401</nDPS>
+<dCompet>2026-09-10</dCompet><tpEmit>1</tpEmit><cLocEmi>4314902</cLocEmi>
+<prest><CNPJ>42044103000101</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>80685405000140</CNPJ><xNome>INDÚSTRIA DE ALIMENTOS SABOR BOM LTDA</xNome><end><endNac><cMun>4202404</cMun><CEP>89010000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>3359</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>4314902</cLocPrestacao></locPrest>
+<cServ><cTribNac>110201</cTribNac><xDescServ>Vigilância patrimonial desarmada 12x36</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>35310.77</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>2.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>35310.77</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>229.52</vPis><vCofins>1059.32</vCofins><tpRetPisCofins>1</tpRetPisCofins></piscofins><vRetIRRF>529.66</vRetIRRF><vRetCSLL>353.11</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

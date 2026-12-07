@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS33045572289487464000188000000004425526046574188917">
+<xLocEmi>Rio de Janeiro</xLocEmi><xLocPrestacao>Rio de Janeiro</xLocPrestacao><nNFSe>44255</nNFSe>
+<cLocIncid>3304557</cLocIncid><xLocIncid>Rio de Janeiro</xLocIncid><xTribNac>Manutenção e reparação de edificações.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-04-01T10:38:43-03:00</dhProc><nDFSe>494617</nDFSe>
+<emit><CNPJ>89487464000188</CNPJ><IM>718448</IM><xNome>GAMA LIMPEZA E CONSERVAÇÃO EIRELI</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>437</nro><xBairro>CENTRO</xBairro><cMun>3304557</cMun><UF>RJ</UF><CEP>20040002</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>10449.76</vBC><pAliqAplic>3.00</pAliqAplic><vISSQN>313.49</vISSQN><vTotalRet>642.66</vTotalRet><vLiq>9807.10</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS330455728948746400018800001000000000005214">
+<tpAmb>2</tpAmb><dhEmi>2026-04-01T10:38:38-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>5214</nDPS>
+<dCompet>2026-04-01</dCompet><tpEmit>1</tpEmit><cLocEmi>3304557</cLocEmi>
+<prest><CNPJ>89487464000188</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>39725844000135</CNPJ><xNome>INDÚSTRIA DE ALIMENTOS SABOR BOM LTDA</xNome><end><endNac><cMun>4202404</cMun><CEP>89010000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>4987</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>3304557</cLocPrestacao></locPrest>
+<cServ><cTribNac>071701</cTribNac><xDescServ>Manutenção corretiva em sistema hidráulico do galpão 3</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>10449.76</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>3.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>10449.76</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>67.92</vPis><vCofins>313.49</vCofins><tpRetPisCofins>1</tpRetPisCofins></piscofins><vRetIRRF>156.75</vRetIRRF><vRetCSLL>104.50</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS43149022100011287796095000000009954926100353157964">
+<xLocEmi>Porto Alegre</xLocEmi><xLocPrestacao>Porto Alegre</xLocPrestacao><nNFSe>99549</nNFSe>
+<cLocIncid>4314902</cLocIncid><xLocIncid>Porto Alegre</xLocIncid><xTribNac>Vigilância, segurança ou monitoramento de bens.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-10-04T09:10:38-03:00</dhProc><nDFSe>759237</nDFSe>
+<emit><CPF>11287796095</CPF><IM>114286</IM><xNome>CARLOS EDUARDO LIMA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>2385</nro><xBairro>CENTRO</xBairro><cMun>4314902</cMun><UF>RS</UF><CEP>90010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>25868.75</vBC><pAliqAplic>3.00</pAliqAplic><vISSQN>776.06</vISSQN><vTotalRet>0.00</vTotalRet><vLiq>25868.75</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS431490210001128779609500001000000000008348">
+<tpAmb>2</tpAmb><dhEmi>2026-10-04T09:10:33-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>8348</nDPS>
+<dCompet>2026-10-04</dCompet><tpEmit>1</tpEmit><cLocEmi>4314902</cLocEmi>
+<prest><CPF>11287796095</CPF><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+
+<serv><locPrest><cLocPrestacao>4314902</cLocPrestacao></locPrest>
+<cServ><cTribNac>110201</cTribNac><xDescServ>Vigilância patrimonial desarmada 12x36</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>27230.26</vServ></vServPrest><vDescCondIncond><vDescIncond>1361.51</vDescIncond></vDescCondIncond>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>3.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>25868.75</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>168.15</vPis><vCofins>776.06</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

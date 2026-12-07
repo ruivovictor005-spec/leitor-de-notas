@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS53001082213056159000170000000006723426072126154459">
+<xLocEmi>Brasília</xLocEmi><xLocPrestacao>Brasília</xLocPrestacao><nNFSe>67234</nNFSe>
+<cLocIncid>5300108</cLocIncid><xLocIncid>Brasília</xLocIncid><xTribNac>Vigilância, segurança ou monitoramento de bens.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-07-27T17:51:00-03:00</dhProc><nDFSe>688886</nDFSe>
+<emit><CNPJ>13056159000170</CNPJ><IM>258137</IM><xNome>ETA MARKETING DIGITAL E COMUNICAÇÃO LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>2018</nro><xBairro>CENTRO</xBairro><cMun>5300108</cMun><UF>DF</UF><CEP>70040000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>8880.49</vBC><pAliqAplic>2.00</pAliqAplic><vISSQN>177.61</vISSQN><vTotalRet>546.14</vTotalRet><vLiq>8334.35</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS530010821305615900017000001000000000004899">
+<tpAmb>2</tpAmb><dhEmi>2026-07-27T17:50:55-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>4899</nDPS>
+<dCompet>2026-07-27</dCompet><tpEmit>1</tpEmit><cLocEmi>5300108</cLocEmi>
+<prest><CNPJ>13056159000170</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>27724407000118</CNPJ><xNome>COMÉRCIO DE PEÇAS RODA VIVA LTDA</xNome><end><endNac><cMun>3106200</cMun><CEP>30130000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>3752</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>5300108</cLocPrestacao></locPrest>
+<cServ><cTribNac>110201</cTribNac><xDescServ>Vigilância patrimonial desarmada 12x36</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>9867.21</vServ></vServPrest><vDescCondIncond><vDescIncond>986.72</vDescIncond></vDescCondIncond>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>2.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>8880.49</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>57.72</vPis><vCofins>266.41</vCofins><tpRetPisCofins>3</tpRetPisCofins></piscofins><vRetIRRF>133.21</vRetIRRF><vRetCSLL>88.80</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

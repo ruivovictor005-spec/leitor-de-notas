@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS41069022231860320000145000000005575326115342965216">
+<xLocEmi>Curitiba</xLocEmi><xLocPrestacao>Curitiba</xLocPrestacao><nNFSe>55753</nNFSe>
+<cLocIncid>4106902</cLocIncid><xLocIncid>Curitiba</xLocIncid><xTribNac>Assessoria ou consultoria de qualquer natureza.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-11-28T09:24:22-03:00</dhProc><nDFSe>401644</nDFSe>
+<emit><CNPJ>31860320000145</CNPJ><IM>500419</IM><xNome>BETA TECNOLOGIA E SISTEMAS LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>725</nro><xBairro>CENTRO</xBairro><cMun>4106902</cMun><UF>PR</UF><CEP>80010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>24441.26</vBC><pAliqAplic>3.00</pAliqAplic><vISSQN>733.24</vISSQN><vTotalRet>892.11</vTotalRet><vLiq>23549.15</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS410690223186032000014500001000000000008733">
+<tpAmb>2</tpAmb><dhEmi>2026-11-28T09:24:17-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>8733</nDPS>
+<dCompet>2026-11-28</dCompet><tpEmit>1</tpEmit><cLocEmi>4106902</cLocEmi>
+<prest><CNPJ>31860320000145</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+
+<serv><locPrest><cLocPrestacao>4106902</cLocPrestacao></locPrest>
+<cServ><cTribNac>170101</cTribNac><xDescServ>Consultoria tributária referente ao mês de competência</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>25727.64</vServ></vServPrest><vDescCondIncond><vDescIncond>1286.38</vDescIncond></vDescCondIncond>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>3.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>24441.26</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>158.87</vPis><vCofins>733.24</vCofins><tpRetPisCofins>4</tpRetPisCofins></piscofins></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

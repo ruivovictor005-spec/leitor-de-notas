@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS43149022100073587355797000000005668226060374246147">
+<xLocEmi>Porto Alegre</xLocEmi><xLocPrestacao>Porto Alegre</xLocPrestacao><nNFSe>56682</nNFSe>
+<cLocIncid>4314902</cLocIncid><xLocIncid>Porto Alegre</xLocIncid><xTribNac>Vigilância, segurança ou monitoramento de bens.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-06-25T11:52:56-03:00</dhProc><nDFSe>942361</nDFSe>
+<emit><CPF>73587355797</CPF><IM>974770</IM><xNome>JOÃO DA SILVA PEREIRA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>254</nro><xBairro>CENTRO</xBairro><cMun>4314902</cMun><UF>RS</UF><CEP>90010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>20954.84</vBC><pAliqAplic>3.00</pAliqAplic><vISSQN>628.65</vISSQN><vTotalRet>628.65</vTotalRet><vLiq>20326.19</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS431490210007358735579700001000000000001438">
+<tpAmb>2</tpAmb><dhEmi>2026-06-25T11:52:51-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>1438</nDPS>
+<dCompet>2026-06-25</dCompet><tpEmit>1</tpEmit><cLocEmi>4314902</cLocEmi>
+<prest><CPF>73587355797</CPF><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>01415618000185</CNPJ><xNome>COMÉRCIO DE PEÇAS RODA VIVA LTDA</xNome><end><endNac><cMun>4106902</cMun><CEP>80010000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>513</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>4314902</cLocPrestacao></locPrest>
+<cServ><cTribNac>110201</cTribNac><xDescServ>Vigilância patrimonial desarmada 12x36</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>20954.84</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>2</tpRetISSQN><pAliq>3.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>20954.84</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>136.21</vPis><vCofins>628.65</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

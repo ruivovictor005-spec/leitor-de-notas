@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS53001082246584095000139000000006642826017075477891">
+<xLocEmi>Brasília</xLocEmi><xLocPrestacao>Brasília</xLocPrestacao><nNFSe>66428</nNFSe>
+<cLocIncid>5300108</cLocIncid><xLocIncid>Brasília</xLocIncid><xTribNac>Vigilância, segurança ou monitoramento de bens.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-01-07T12:07:55-03:00</dhProc><nDFSe>558543</nDFSe>
+<emit><CNPJ>46584095000139</CNPJ><IM>517015</IM><xNome>ZETA SEGURANÇA PATRIMONIAL LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>274</nro><xBairro>CENTRO</xBairro><cMun>5300108</cMun><UF>DF</UF><CEP>70040000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>40118.04</vBC><pAliqAplic>2.00</pAliqAplic><vISSQN>802.36</vISSQN><vTotalRet>802.36</vTotalRet><vLiq>39315.68</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS530010824658409500013900001000000000008541">
+<tpAmb>2</tpAmb><dhEmi>2026-01-07T12:07:50-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>8541</nDPS>
+<dCompet>2026-01-07</dCompet><tpEmit>1</tpEmit><cLocEmi>5300108</cLocEmi>
+<prest><CNPJ>46584095000139</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+<toma><CNPJ>14058322000104</CNPJ><xNome>COMÉRCIO DE PEÇAS RODA VIVA LTDA</xNome><end><endNac><cMun>4314902</cMun><CEP>90010000</CEP></endNac><xLgr>AVENIDA BRASIL</xLgr><nro>3171</nro><xBairro>DISTRITO INDUSTRIAL</xBairro></end><email>fiscal@tomador.com.br</email></toma>
+<serv><locPrest><cLocPrestacao>5300108</cLocPrestacao></locPrest>
+<cServ><cTribNac>110201</cTribNac><xDescServ>Vigilância patrimonial desarmada 12x36</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>40118.04</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>2</tpRetISSQN><pAliq>2.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>40118.04</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>260.77</vPis><vCofins>1203.54</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

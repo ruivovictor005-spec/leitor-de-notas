@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS41069022261682812000159000000005121426076204033655">
+<xLocEmi>Curitiba</xLocEmi><xLocPrestacao>Curitiba</xLocPrestacao><nNFSe>51214</nNFSe>
+<cLocIncid>4106902</cLocIncid><xLocIncid>Curitiba</xLocIncid><xTribNac>Vigilância, segurança ou monitoramento de bens.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-07-01T12:41:17-03:00</dhProc><nDFSe>583295</nDFSe>
+<emit><CNPJ>61682812000159</CNPJ><IM>820606</IM><xNome>ZETA SEGURANÇA PATRIMONIAL LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>666</nro><xBairro>CENTRO</xBairro><cMun>4106902</cMun><UF>PR</UF><CEP>80010000</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>13283.78</vBC><pAliqAplic>2.00</pAliqAplic><vISSQN>265.68</vISSQN><vTotalRet>816.95</vTotalRet><vLiq>12466.83</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS410690226168281200015900001000000000006636">
+<tpAmb>2</tpAmb><dhEmi>2026-07-01T12:41:12-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>6636</nDPS>
+<dCompet>2026-07-01</dCompet><tpEmit>1</tpEmit><cLocEmi>4106902</cLocEmi>
+<prest><CNPJ>61682812000159</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+
+<serv><locPrest><cLocPrestacao>4106902</cLocPrestacao></locPrest>
+<cServ><cTribNac>110201</cTribNac><xDescServ>Vigilância patrimonial desarmada 12x36</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>13283.78</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>2.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>13283.78</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>86.34</vPis><vCofins>398.51</vCofins><tpRetPisCofins>1</tpRetPisCofins></piscofins><vRetIRRF>199.26</vRetIRRF><vRetCSLL>132.84</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

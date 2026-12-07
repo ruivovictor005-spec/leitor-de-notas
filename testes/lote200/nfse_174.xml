@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS33045572100090982412800000000000778526082562545902">
+<xLocEmi>Rio de Janeiro</xLocEmi><xLocPrestacao>Rio de Janeiro</xLocPrestacao><nNFSe>7785</nNFSe>
+<cLocIncid>3304557</cLocIncid><xLocIncid>Rio de Janeiro</xLocIncid><xTribNac>Limpeza, manutenção e conservação de imóveis.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-08-15T15:10:57-03:00</dhProc><nDFSe>312899</nDFSe>
+<emit><CPF>90982412800</CPF><IM>339283</IM><xNome>JOÃO DA SILVA PEREIRA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>2599</nro><xBairro>CENTRO</xBairro><cMun>3304557</cMun><UF>RJ</UF><CEP>20040002</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>19424.43</vBC><pAliqAplic>5.00</pAliqAplic><vISSQN>971.22</vISSQN><vTotalRet>291.37</vTotalRet><vLiq>19133.06</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS330455710009098241280000001000000000001745">
+<tpAmb>2</tpAmb><dhEmi>2026-08-15T15:10:52-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>1745</nDPS>
+<dCompet>2026-08-15</dCompet><tpEmit>1</tpEmit><cLocEmi>3304557</cLocEmi>
+<prest><CPF>90982412800</CPF><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+
+<serv><locPrest><cLocPrestacao>3304557</cLocPrestacao></locPrest>
+<cServ><cTribNac>071001</cTribNac><xDescServ>Serviços de limpeza e conservação predial - posto 44h</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>19424.43</vServ></vServPrest>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>5.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>19424.43</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>126.26</vPis><vCofins>582.73</vCofins><tpRetPisCofins>2</tpRetPisCofins></piscofins><vRetIRRF>291.37</vRetIRRF></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>

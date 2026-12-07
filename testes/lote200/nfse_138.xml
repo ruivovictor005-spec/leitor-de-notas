@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<NFSe versao="1.01" xmlns="http://www.sped.fazenda.gov.br/nfse">
+<infNFSe Id="NFS33045572241190425000198000000004081426076683486961">
+<xLocEmi>Rio de Janeiro</xLocEmi><xLocPrestacao>Rio de Janeiro</xLocPrestacao><nNFSe>40814</nNFSe>
+<cLocIncid>3304557</cLocIncid><xLocIncid>Rio de Janeiro</xLocIncid><xTribNac>Vigilância, segurança ou monitoramento de bens.</xTribNac>
+<verAplic>SefinNac_1.6.0</verAplic><ambGer>2</ambGer><tpEmis>1</tpEmis><procEmi>1</procEmi>
+<cStat>100</cStat><dhProc>2026-07-10T18:01:19-03:00</dhProc><nDFSe>964922</nDFSe>
+<emit><CNPJ>41190425000198</CNPJ><IM>705682</IM><xNome>ETA MARKETING DIGITAL E COMUNICAÇÃO LTDA</xNome>
+<enderNac><xLgr>RUA DAS FLORES</xLgr><nro>1933</nro><xBairro>CENTRO</xBairro><cMun>3304557</cMun><UF>RJ</UF><CEP>20040002</CEP></enderNac>
+<fone>4733220000</fone><email>financeiro@prestador.com.br</email></emit>
+<valores><vBC>11629.48</vBC><pAliqAplic>3.00</pAliqAplic><vISSQN>348.88</vISSQN><vTotalRet>715.20</vTotalRet><vLiq>10914.28</vLiq></valores>
+<DPS versao="1.01"><infDPS Id="DPS330455724119042500019800001000000000001183">
+<tpAmb>2</tpAmb><dhEmi>2026-07-10T18:01:14-03:00</dhEmi><verAplic>1.0</verAplic><serie>00001</serie><nDPS>1183</nDPS>
+<dCompet>2026-07-10</dCompet><tpEmit>1</tpEmit><cLocEmi>3304557</cLocEmi>
+<prest><CNPJ>41190425000198</CNPJ><regTrib><opSimpNac>1</opSimpNac><regEspTrib>0</regEspTrib></regTrib></prest>
+
+<serv><locPrest><cLocPrestacao>3304557</cLocPrestacao></locPrest>
+<cServ><cTribNac>110201</cTribNac><xDescServ>Vigilância patrimonial desarmada 12x36</xDescServ></cServ></serv>
+<valores><vServPrest><vServ>12921.64</vServ></vServPrest><vDescCondIncond><vDescIncond>1292.16</vDescIncond></vDescCondIncond>
+<trib><tribMun><tribISSQN>1</tribISSQN><tpRetISSQN>1</tpRetISSQN><pAliq>3.00</pAliq></tribMun>
+<tribFed><piscofins><CST>01</CST><vBCPisCofins>11629.48</vBCPisCofins><pAliqPis>0.65</pAliqPis><pAliqCofins>3.00</pAliqCofins><vPis>75.59</vPis><vCofins>348.88</vCofins><tpRetPisCofins>3</tpRetPisCofins></piscofins><vRetIRRF>174.44</vRetIRRF><vRetCSLL>116.29</vRetCSLL></tribFed>
+<totTrib><indTotTrib>0</indTotTrib></totTrib></trib></valores>
+</infDPS></DPS>
+</infNFSe>
+</NFSe>
